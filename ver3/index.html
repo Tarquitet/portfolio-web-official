@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portafolio de David Josué Pinto Gómez (Tarquitet), Ingeniero en Multimedia."
+    />
+    <meta name="author" content="David Josué Pinto Gómez - Tarquitet" />
+    <meta name="theme-color" content="#eee9e6" />
+    <title>Tarquitet | Portafolio</title>
+
+    <link rel="icon" type="image/png" href="../assets/ico/favicon-96x96.png" sizes="96x96" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Manrope:wght@300;600;800&family=Syne:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../common/css/styles_v2.min.css" />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/components.css" />
+  </head>
+
+  <body class="loading">
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-circle" id="cursor-circle"></div>
+
+    <div class="preloader" id="preloader">
+      <div class="loader-content">
+        <div class="liquid-number" id="load-num">0</div>
+        <div class="loader-bar"><div class="bar-fill" id="bar-fill"></div></div>
+        <div class="loader-text" id="random-text">INICIALIZANDO...</div>
+      </div>
+    </div>
+
+    <header class="ui-frame">
+      <a href="#profile-section" class="brand">TARQUITET<span class="blink">_</span></a>
+      <nav class="nav-minimal" aria-label="Navegación principal">
+        <span class="sys-text">CARGANDO...</span>
+      </nav>
+      <div class="header-actions">
+        <div class="status-indicator"><span class="status-dot"></span><span data-i18n="hero.status"></span></div>
+        <button class="lang-btn" id="language-toggle" type="button" aria-label="Cambiar idioma">EN</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="ticker-center-wrap">
+          <div class="ticker-track" id="hero-ticker-1"></div>
+          <div class="ticker-track reverse" id="hero-ticker-2"></div>
+        </div>
+
+        <div class="hero-center">
+          <h1 class="title-main">
+            <span class="sr-only">David Josué Pinto Gómez - Ingeniero en Multimedia, Desarrollador y Diseñador</span>
+            <span class="row interactive-brand" id="hero-trigger" aria-hidden="true">TARQUITET</span>
+            <span class="row" aria-hidden="true">IS = TO</span>
+            <span class="row accent-row" aria-hidden="true">&gt; <span class="typing-text"></span><span class="cursor">|</span></span>
+          </h1>
+          <p class="hero-sub" data-i18n="hero.description"></p>
+          <a class="scroll-hint" href="#project-browser">
+            <img src="../assets/icons/arrow-down.svg" class="hero-icon" alt="" />
+            <span data-i18n="projects.title"></span>
+            <img src="../assets/icons/arrow-down.svg" class="hero-icon" alt="" />
+          </a>
+        </div>
+      </section>
+
+      <section class="profile-section" id="profile-section">
+        <div class="tech-ticker-section">
+          <div class="tech-ticker-wrap"><div class="tech-track"></div></div>
+        </div>
+
+        <div class="profile-grid">
+          <div class="p-visual" id="profile-trigger"></div>
+          <div class="p-content">
+            <h2 class="p-title" data-i18n="about.eyebrow"></h2>
+            <input type="checkbox" id="bio-toggle" hidden />
+            <div class="p-bio"><p data-i18n="about.description"></p></div>
+            <label for="bio-toggle" id="read-more-btn" class="bio-btn-css">
+              <span class="text-more">&lt; LEER MÁS &gt;</span>
+              <span class="text-less">&gt; LEER MENOS &lt;</span>
+            </label>
+
+            <div class="p-stats">
+              <div class="stat">
+                <span class="label" id="lang-lbl-1"></span>
+                <span class="val" id="lang-val-1"></span>
+              </div>
+              <div class="stat interactive" id="open-duo">
+                <span class="label" id="lang-lbl-2"></span>
+                <span class="val" id="lang-val-2"></span>
+              </div>
+              <dialog id="duo-modal" class="native-modal">
+                <div class="modal-inner">
+                  <h3 class="modal-title" id="duo-title"></h3>
+                  <p class="modal-text" id="duo-desc"></p>
+                  <div class="duo-bar-wrap"><div class="duo-bar-fill" id="duo-bar" style="width: 0%"></div></div>
+                  <span class="duo-score" id="duo-score">...</span>
+                  <form method="dialog"><button class="btn-sys">&gt; CERRAR &lt;</button></form>
+                </div>
+              </dialog>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="hero-divider" id="project-browser">
+        <div class="hd-content">
+          <h2 class="hd-title">
+            <span class="hd-row big-text" data-i18n="projects.title"></span>
+            <span class="hd-row mid-text">&</span>
+            <span class="hd-row accent-text" data-i18n="projects.titleAccent"></span>
+          </h2>
+          <p class="hd-sub" data-i18n="projects.intro"></p>
+        </div>
+      </section>
+
+      <section class="project-browser">
+        <div class="project-browser-inner">
+          <div class="project-filters" aria-label="Filtros de proyectos">
+            <label>
+              <span data-i18n="projects.typeLabel"></span>
+              <select id="type-filter"></select>
+            </label>
+            <label>
+              <span data-i18n="projects.categoryLabel"></span>
+              <select id="category-filter"></select>
+            </label>
+            <label>
+              <span data-i18n="projects.toolLabel"></span>
+              <select id="tool-filter"></select>
+            </label>
+            <p class="project-count"><span id="project-count">65</span> <span data-i18n="projects.count"></span></p>
+          </div>
+          <p id="projects-empty" class="empty-state" hidden data-i18n="projects.empty"></p>
+          <p id="projects-error" class="load-error" role="alert" hidden data-i18n="projects.error"></p>
+        </div>
+      </section>
+
+      <div id="dynamic-sections-root"></div>
+
+      <footer id="contact">
+        <div class="footer-container">
+          <span class="footer-section-label" data-i18n="contact.socials"></span>
+          <div class="contact-grid" id="contact-inject"></div>
+          <div class="footer-bottom">TARQUITET © <span id="footer-year"></span></div>
+        </div>
+        <div id="toast">COPIADO AL PORTAPAPELES</div>
+      </footer>
+    </main>
+
+    <template id="uni-card-template">
+      <article class="uni-card">
+        <div class="uni-img-box">
+          <div class="card-badges-overlay"></div>
+          <a class="card-link-wrapper" target="_blank" rel="noopener noreferrer">
+            <img src="" alt="" class="card-img" loading="lazy" />
+          </a>
+        </div>
+        <div class="uni-info">
+          <h3 class="uni-title">_</h3>
+          <div class="uni-date"></div>
+          <a href="" target="_blank" rel="noopener noreferrer" class="uni-link card-cta">_</a>
+        </div>
+      </article>
+    </template>
+
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script src="../common/js/utils.min.js"></script>
+    <script src="../common/js/cv_data.min.js"></script>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

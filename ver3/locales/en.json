@@ -1,0 +1,97 @@
+{
+  "language": {
+    "switch": "Switch language to Spanish"
+  },
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "about": "About",
+    "contact": "Contact",
+    "services": "SERVICES"
+  },
+  "sections": {
+    "profile": {
+      "title": "PROFILE",
+      "subtitle": "About me",
+      "menu": "PROFILE"
+    },
+    "development": {
+      "title": "DEVELOP<br/>CODER",
+      "subtitle": "WEB | SCRIPTS | AUTOMATION",
+      "menu": "DEVELOPMENT"
+    },
+    "video": {
+      "title": "VIDEOS<br/>EDIT",
+      "subtitle": "YOUTUBE | SHORTS",
+      "menu": "VIDEO"
+    },
+    "design": {
+      "title": "DESIGN<br/>RENDERS",
+      "subtitle": "Thumbnails | 3D | Logos | Backgrounds",
+      "menu": "DESIGN"
+    },
+    "commissions": {
+      "menu": "ART"
+    },
+    "contact": {
+      "title": "CONTACT",
+      "menu": "CONTACT"
+    }
+  },
+  "hero": {
+    "status": "AVAILABLE FOR PROJECTS",
+    "greeting": "Engineer and artist.",
+    "title": "Ideas brought to digital life.",
+    "description": "I combine technical ingenuity and artistic vision to create clear, useful, and memorable digital experiences.",
+    "cta": "Explore projects",
+    "secondary": "Get to know my approach",
+    "note": "Creativity with purpose"
+  },
+  "projects": {
+    "eyebrow": "SELECTED WORK",
+    "title": "Featured",
+    "titleAccent": " projects.",
+    "intro": "All of my development, design, and audiovisual work.",
+    "typeLabel": "Work type",
+    "categoryLabel": "Category",
+    "toolLabel": "Tool",
+    "allTools": "All tools",
+    "view": "View project",
+    "viewDesign": "View design",
+    "viewVideo": "Watch video",
+    "count": "projects",
+    "empty": "No projects match these filters.",
+    "error": "Projects could not be loaded. Please refresh the page."
+  },
+  "categories": {
+    "all": "All categories",
+    "professional": "Professional",
+    "university": "University",
+    "personal": "Personal"
+  },
+  "projectTypes": {
+    "all": "All types",
+    "development": "Development",
+    "design": "Design",
+    "video": "Video",
+    "art": "Art"
+  },
+  "about": {
+    "eyebrow": "PROFILE",
+    "title": "Technology with intent.\nDesign with purpose.",
+    "description": "I'm David Josué Pinto Gómez, a Multimedia Engineer also known as Tarquitet. My work lives where engineering logic meets artistic sensibility: I turn complex ideas into thoughtful, functional digital products.",
+    "github": "Explore my GitHub"
+  },
+  "contact": {
+    "eyebrow": "NEXT STEP",
+    "title": "Shall we create something",
+    "titleAccent": "extraordinary?",
+    "email": "Let's talk",
+    "socials": "YOU CAN ALSO FIND ME ON"
+  },
+  "footer": {
+    "email": "EMAIL",
+    "artNetworks": "ARTISTIC NETWORKS",
+    "professionalNetworks": "PROFESSIONAL NETWORKS"
+  }
+}

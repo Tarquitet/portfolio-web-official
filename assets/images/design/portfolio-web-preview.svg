@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#130909" />
+      <stop offset="1" stop-color="#050505" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff351f" />
+      <stop offset="1" stop-color="#ff702e" />
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#background)" />
+  <rect width="1280" height="8" fill="url(#accent)" />
+  <path d="M0 104h1280" stroke="#ff5130" stroke-opacity=".35" stroke-width="2" />
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="64" y="70" fill="#fff" font-size="26" font-weight="800" letter-spacing="4">TARQUITET_</text>
+    <text x="720" y="68" fill="#c6b8b5" font-size="15" letter-spacing="2">PROFILE   PROJECTS   CONTACT</text>
+    <text x="110" y="265" fill="#f3edeb" font-size="68" font-weight="700" letter-spacing="-2">HEY, SOY</text>
+    <text x="110" y="350" fill="#ff5130" font-size="82" font-weight="800" letter-spacing="-3">TARQUITET</text>
+    <text x="116" y="407" fill="#bba9a5" font-size="21" letter-spacing="5">INGENIERO EN MULTIMEDIA</text>
+    <text x="116" y="490" fill="#ff7049" font-family="Consolas,monospace" font-size="20">&gt; DISEÑO / DESARROLLO / VIDEO</text>
+    <path d="M940 210a115 115 0 0 1 205 72" fill="none" stroke="#ff5130" stroke-opacity=".65" stroke-width="3" />
+    <path d="M970 238a78 78 0 0 1 140 48" fill="none" stroke="#ff5130" stroke-opacity=".35" stroke-width="2" />
+    <path d="m850 474 210-28-30 170-205 30z" fill="none" stroke="#ff5130" stroke-opacity=".6" stroke-width="2" />
+    <path d="M85 590h1110" stroke="#ff5130" stroke-opacity=".35" stroke-width="2" />
+  </g>
+</svg>

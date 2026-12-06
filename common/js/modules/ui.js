@@ -218,7 +218,7 @@ export class UI {
     }, 50);
 
     // 3. FINALIZACIÓN REAL (Cuando window.load confirma que todo bajó)
-    window.addEventListener('load', () => {
+    const finishLoading = () => {
       clearInterval(animInterval);
 
       // Tramo final rápido del 90 al 100%
@@ -249,7 +249,13 @@ export class UI {
           }, 500);
         }
       }, 20);
-    });
+    };
+
+    if (document.readyState === 'complete') {
+      finishLoading();
+    } else {
+      window.addEventListener('load', finishLoading, { once: true });
+    }
   }
 
   getCombinedTickerData() {

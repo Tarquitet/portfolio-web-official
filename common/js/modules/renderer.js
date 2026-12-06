@@ -5,6 +5,8 @@ export class Renderer {
     this.data = data;
     this.gallery = gallery;
     this.cachedVideos = null;
+    this.includeUniversityProjects = false;
+    this.maxProjectsPerSection = 10;
 
     // Referencia al template del HTML (asegúrate de haberlo puesto en index.html)
     this.template = document.getElementById('uni-card-template');
@@ -37,6 +39,7 @@ export class Renderer {
     // 2. Obtenemos el nombre. EJEMPLO: "mi-proyecto.webp"
     const file = item.img || item.fileName || item.image;
     if (!file) return '';
+    if (file.startsWith('/')) return file;
 
     // 3. Mapeo de Categoría
     const cat = type === 'ART' ? 'ART' : type === 'DESIGN' ? 'DESIGN' : 'DEV';
@@ -85,20 +88,40 @@ export class Renderer {
     return result;
   }
 
-  async _fetchGithubRepos(username = 'tarquitet') {
+  async _fetchGithubRepos(username = 'tarquitet', excludedLinks = []) {
+    if (this.githubProjectsCache) return this.githubProjectsCache;
+
     try {
-      // 1. Traemos los repositorios públicos ordenados por los actualizados más recientemente
-      const res = await fetch(`https://api.github.com/users/${username}/repos?sort=updated&per_page=6`);
+      const res = await fetch(
+        `https://api.github.com/users/${username}/repos?type=owner&sort=updated&per_page=100`,
+      );
+      if (!res.ok) throw new Error(`GitHub API returned ${res.status}`);
       const repos = await res.json();
+      if (!Array.isArray(repos)) throw new Error('GitHub API response was not a repository list');
+
+      const excludedNames = new Set(
+        excludedLinks
+          .map((link) => link.match(/^https?:\/\/(?:www\.)?github\.com\/[^/]+\/([^/?#]+)/i)?.[1])
+          .filter(Boolean)
+          .map((name) => name.replace(/\.git$/i, '').toLowerCase()),
+      );
+      this.githubStats = {
+        repositories: repos.length,
+        excludedForks: repos.filter((repo) => repo.fork).length,
+      };
+      const originalRepos = repos.filter(
+        (repo) => !repo.fork && !excludedNames.has(repo.name.toLowerCase()),
+      );
 
       // 2. Mapeamos cada repositorio para intentar sacarle la imagen de su README
       const githubProjects = await Promise.all(
-        repos.map(async (repo) => {
+        originalRepos.map(async (repo) => {
           let firstImage = null;
+          const branch = repo.default_branch || 'main';
+          const rawBase = `https://raw.githubusercontent.com/${repo.full_name}/${branch}/`;
 
           try {
-            // Buscamos el README.md en la rama 'main' (o 'master')
-            const readmeRes = await fetch(`https://raw.githubusercontent.com/${username}/${repo.name}/main/README.md`);
+            const readmeRes = await fetch(`${rawBase}README.md`);
             if (readmeRes.ok) {
               const readmeText = await readmeRes.text();
 
@@ -107,7 +130,10 @@ export class Renderer {
               const match = readmeText.match(regex);
 
               // Si encuentra un match, guardamos la URL de la imagen
-              if (match) firstImage = match[1] || match[2];
+              if (match) {
+                const imageUrl = match[1] || match[2];
+                firstImage = imageUrl.startsWith('http') ? imageUrl : `${rawBase}${imageUrl.replace(/^\.\//, '')}`;
+              }
             }
           } catch (e) {
             // Silencioso, si falla es porque no hay README o no hay rama main
@@ -118,9 +144,11 @@ export class Renderer {
             title: repo.name.replace(/-/g, ' ').toUpperCase(),
             category: 'DEV',
             context: 'PERSONAL',
+            projectType: 'development',
+            projectCategory: 'personal',
             link: repo.html_url,
             // Si no encuentra imagen, le podemos poner un placeholder por defecto de tu assets
-            img: firstImage || 'github_placeholder.webp',
+            img: firstImage || 'tarquitet-site.avif',
             desc: repo.description || 'Repositorio público en GitHub',
             // El Zig-Zag lo agrupará bajo el lenguaje principal del repo
             tools: ['GITHUB', repo.language || 'CODE'],
@@ -131,6 +159,7 @@ export class Renderer {
       );
 
       // Filtramos por si acaso quieres omitir los que definitivamente no tienen imagen
+      this.githubProjectsCache = githubProjects;
       return githubProjects;
     } catch (e) {
       console.warn('⚠️ Error cargando feed de GitHub.', e);
@@ -174,6 +203,16 @@ export class Renderer {
     if (!this.template) return null;
 
     const clone = this.template.content.cloneNode(true);
+    const card = clone.querySelector('.uni-card');
+    if (card) {
+      if (item.projectId) card.dataset.projectId = item.projectId;
+      card.dataset.projectType =
+        item.projectType || ({ DEV: 'development', DESIGN: 'design', VIDEO: 'video', ART: 'art' }[type] || '');
+      card.dataset.projectCategory =
+        item.projectCategory ||
+        ({ UNIVERSITY: 'university', PROFESSIONAL: 'professional', PERSONAL: 'personal' }[item.context] || 'personal');
+      card.dataset.projectTools = JSON.stringify(item.tools || item.tags || []);
+    }
 
     const visualBox = clone.querySelector('.uni-img-box');
     const img = clone.querySelector('.card-img');
@@ -239,10 +278,15 @@ export class Renderer {
 
     // 4. RENDERIZADO DE IMAGEN (Con el unificador)
     if (img) {
-      img.src = imgSrc;
+      if (imgSrc) {
+        img.src = imgSrc;
+      } else {
+        img.removeAttribute('src');
+        if (visualBox) visualBox.classList.add('no-image');
+      }
       img.alt = item.title;
       img.onerror = function () {
-        this.onerror = null;
+        if (window.Utils) window.Utils.handleImgError(this);
       };
     }
 
@@ -296,8 +340,7 @@ export class Renderer {
     if (isMobile) {
       container.classList.add('mobile-swipe-mode');
 
-      // 1. Mostrar siempre el botón "Ver más" en móvil (para navegar fácil)
-      const showSeeMoreMobile = true;
+      const showSeeMoreMobile = hasMore;
       const totalCount = items.length + (showSeeMoreMobile ? 1 : 0);
 
       // 2. Indicador (1 / X)
@@ -467,69 +510,16 @@ export class Renderer {
 
   // --- SECCIONES INDIVIDUALES ---
   async renderDev() {
-    const localDev = this.data.filter((p) => !p.pdfOnly && p.category === 'DEV' && p.context !== 'UNIVERSITY');
+    const localDev = this.data.filter(
+      (p) =>
+        !p.pdfOnly &&
+        p.category === 'DEV' &&
+        (this.includeUniversityProjects || p.context !== 'UNIVERSITY'),
+    );
     const localLinks = this.data.map((p) => p.link).filter((link) => link);
-
-    let githubProjects = [];
-
-    try {
-      const res = await fetch(`https://api.github.com/users/tarquitet/repos?sort=updated&per_page=15`);
-      const repos = await res.json();
-      const newRepos = repos.filter((repo) => !localLinks.includes(repo.html_url));
-
-      githubProjects = await Promise.all(
-        newRepos.map(async (repo) => {
-          let firstImage = null;
-          try {
-            const readmeRes = await fetch(`https://raw.githubusercontent.com/tarquitet/${repo.name}/main/README.md`);
-            if (readmeRes.ok) {
-              const readmeText = await readmeRes.text();
-
-              // Búsqueda global de todas las imágenes en el Markdown o HTML
-              const regex = /!\[.*?\]\((.*?)\)|<img.*?src=["'](.*?)["']/g;
-              let match;
-
-              // Recorremos las imágenes hasta encontrar una válida
-              while ((match = regex.exec(readmeText)) !== null) {
-                const url = match[1] || match[2];
-
-                // Ignoramos escudos (badges) típicos de GitHub
-                if (url && !url.includes('shields.io') && !url.includes('badge') && !url.endsWith('.svg')) {
-                  // Si la imagen es una ruta local del repo (ej. "images/foto.png"), reconstruimos la URL cruda
-                  if (!url.startsWith('http')) {
-                    // Limpiamos el "./" por si acaso y armamos la ruta hacia raw.githubusercontent
-                    firstImage = `https://raw.githubusercontent.com/tarquitet/${repo.name}/main/${url.replace(/^\.\//, '')}`;
-                  } else {
-                    firstImage = url;
-                  }
-
-                  break; // Encontramos la imagen buena, detenemos la búsqueda
-                }
-              }
-            }
-          } catch (e) {
-            /* Falla silenciosa */
-          }
-
-          return {
-            title: repo.name.replace(/-/g, ' ').toUpperCase(),
-            category: 'DEV',
-            context: 'PERSONAL',
-            link: repo.html_url,
-            img: firstImage || 'github_placeholder.webp', // Asegúrate de tener esta imagen en tus assets por si acaso
-            desc: repo.description || 'Repositorio público en GitHub',
-            tools: ['GITHUB', (repo.language || 'CODE').toUpperCase()],
-            date: repo.updated_at.split('T')[0],
-            isGithub: true,
-          };
-        }),
-      );
-    } catch (e) {
-      console.warn('⚠️ Error cargando repos de GitHub:', e);
-    }
-
+    const githubProjects = await this._fetchGithubRepos('tarquitet', localLinks);
     const allItems = [...localDev, ...githubProjects];
-    const limit = 10;
+    const limit = this.maxProjectsPerSection;
     const hasMore = allItems.length > limit;
 
     const dataToShow = this._zigZagSort(allItems, limit, false);
@@ -539,8 +529,13 @@ export class Renderer {
 
   renderDesign() {
     // Agregamos el filtro !p.pdfOnly
-    const allItems = this.data.filter((e) => !e.pdfOnly && 'DESIGN' === e.category && e.context !== 'UNIVERSITY');
-    const limit = 10;
+    const allItems = this.data.filter(
+      (e) =>
+        !e.pdfOnly &&
+        e.category === 'DESIGN' &&
+        (this.includeUniversityProjects || e.context !== 'UNIVERSITY'),
+    );
+    const limit = this.maxProjectsPerSection;
     const hasMore = allItems.length > limit;
     // Usamos Zig-Zag
     const dataToShow = this._zigZagSort(allItems, limit, false);
@@ -559,7 +554,12 @@ export class Renderer {
   async renderVideo() {
     // 1. Filtramos los manuales ignorando los pdfOnly (por si acaso)
     const manualVideos = this.data
-      .filter((p) => !p.pdfOnly && p.category === 'VIDEO' && p.context !== 'UNIVERSITY')
+      .filter(
+        (p) =>
+          !p.pdfOnly &&
+          p.category === 'VIDEO' &&
+          (this.includeUniversityProjects || p.context !== 'UNIVERSITY'),
+      )
       .map((p) => ({
         ...p,
         id: this._extractYoutubeId(p.link),
@@ -582,6 +582,8 @@ export class Renderer {
             desc: 'Video reciente de YouTube',
             tools: ['YouTube'], // Etiqueta clave para el Zig-Zag
             isManual: false,
+            projectType: 'video',
+            projectCategory: 'personal',
           }));
         }
       } catch (e) {
@@ -604,7 +606,7 @@ export class Renderer {
     }
 
     const allItems = this.cachedVideos || [];
-    const limit = 10;
+    const limit = this.maxProjectsPerSection;
     const hasMore = allItems.length > limit;
 
     // 2. Aplicamos el Zig-Zag a los videos (intercala 'YouTube' con tus otras herramientas)
@@ -616,7 +618,7 @@ export class Renderer {
   renderGallery() {
     // Agregamos el filtro !p.pdfOnly
     const allItems = [...this.gallery].filter((p) => !p.pdfOnly).sort((a, b) => new Date(b.date) - new Date(a.date));
-    const limit = 10;
+    const limit = this.maxProjectsPerSection;
     const hasMore = allItems.length > limit;
     // Usamos Zig-Zag (isArt = true para que lea "tags" en vez de "tools")
     const dataToShow = this._zigZagSort(allItems, limit, true);
@@ -769,7 +771,9 @@ export class Renderer {
     if (!container || !d.contact) return;
 
     const emailVal = d.contact.find((c) => c.icon === 'mail')?.text || '';
-    const profLinks = d.contact.filter((c) => c.icon === 'linkedin' || c.icon === 'github');
+    const profLinks = d.contact.filter(
+      (c) => c.type === 'PROFESSIONAL' && c.icon !== 'mail' && c.link && c.link !== '-',
+    );
     const artLinks = d.contact.filter((c) => c.type === 'ART');
 
     container.innerHTML = `
@@ -786,7 +790,7 @@ export class Renderer {
         ${artLinks
           .map(
             (l) => `
-          <a href="${l.link}" target="_blank" class="icon-link" title="${l.text}">
+          <a href="${l.link}" target="_blank" rel="noopener noreferrer" class="icon-link" title="${l.text}">
             <img src="${iconsBase}${l.icon}.svg">
           </a>
         `,
@@ -798,7 +802,7 @@ export class Renderer {
     <div class="c-item">
       <span class="c-label">REDES PROFESIONALES</span>
       <div class="social-links">
-        ${profLinks.map((l) => `<a href="${l.link}" target="_blank">${l.text.toUpperCase()}</a>`).join('')}
+        ${profLinks.map((l) => `<a href="${l.link}" target="_blank" rel="noopener noreferrer">${l.text.toUpperCase()}</a>`).join('')}
       </div>
     </div>
   `;

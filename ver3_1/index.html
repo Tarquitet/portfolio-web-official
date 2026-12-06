@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101113" />
+    <meta
+      name="description"
+      content="Portafolio de David Josué Pinto Gómez, Ingeniero de Multimedia y creador digital."
+    />
+    <title>Tarquitet — Multimedia Engineer & Creative Developer</title>
+    <link rel="icon" href="../assets/ico/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/site.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="wordmark" href="#home" aria-label="Tarquitet home">TARQUITET<span>_</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#home" data-i18n="nav.home">Inicio</a>
+        <a href="#about" data-i18n="nav.about">Sobre mí</a>
+        <a href="#work" data-i18n="nav.projects">Proyectos</a>
+        <a href="#contact" data-i18n="nav.contact">Contacto</a>
+      </nav>
+      <div class="topbar-end">
+        <span class="availability"><i></i><span data-i18n="hero.status">Disponible</span></span>
+        <button id="language-toggle" class="language-switch" type="button" aria-label="Cambiar idioma">EN</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-gridline" aria-hidden="true"></div>
+        <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+        <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow hero-eyebrow"><span>01</span> <span>CREATIVE TECHNOLOGY / BOGOTÁ, CO</span></p>
+          <h1 class="hero-title" id="hero-greeting">
+            <span class="greeting-line">Hey! Soy</span>
+            <span class="name-line">Tarquitet<span class="name-period">.</span></span>
+          </h1>
+          <p class="hero-degree" id="hero-degree">Ingeniero de Multimedia</p>
+          <div class="typewriter-line">
+            <span class="typewriter-label" id="typewriter-label">AHORA /</span>
+            <span class="typing-text" aria-live="polite"></span>
+            <span class="typing-caret" aria-hidden="true"></span>
+          </div>
+          <a class="hero-link" href="#work">
+            <span data-i18n="hero.cta">Explorar proyectos</span>
+            <span class="arrow" aria-hidden="true">↘</span>
+          </a>
+        </div>
+        <div class="hero-mark" aria-hidden="true">
+          <span class="mark-cross"></span>
+          <span class="mark-core">T.</span>
+          <span class="mark-caption">DESIGN<br />×<br />ENGINEERING</span>
+        </div>
+        <div class="hero-index" aria-hidden="true">PORTFOLIO — 2026</div>
+        <a class="scroll-cue" href="#about" aria-label="Scroll to profile"><span></span></a>
+      </section>
+
+      <section class="about section-wrap" id="about">
+        <div class="section-rail">
+          <span class="eyebrow"><span>02</span> / <span id="about-kicker">IDENTIDAD</span></span>
+          <h2 class="section-title" id="about-title">Una mente,<br /><em>varios lenguajes.</em></h2>
+        </div>
+        <div class="about-layout">
+          <figure class="portrait">
+            <img id="profile-image" src="../assets/images/profile/profile.webp" alt="David Josué Pinto Gómez" />
+            <figcaption><span>DAVID JOSUÉ PINTO GÓMEZ</span><span>AKA TARQUITET</span></figcaption>
+            <span class="portrait-cross" aria-hidden="true">+</span>
+          </figure>
+          <div class="about-copy">
+            <p class="about-intro" data-i18n="about.description">
+              Soy David Josué Pinto Gómez, Ingeniero en Multimedia también conocido como Tarquitet.
+            </p>
+            <p class="about-note" id="about-note">
+              Diseño y desarrollo experiencias digitales donde la claridad visual se encuentra con la lógica técnica.
+            </p>
+            <div class="profile-facts">
+              <div><span>BASE</span><strong>BOGOTÁ, COLOMBIA</strong></div>
+              <div><span>FOCUS</span><strong>DISEÑO / CÓDIGO / VIDEO</strong></div>
+              <div><span>LANG</span><strong>ES / EN</strong></div>
+            </div>
+            <a class="text-link" href="https://github.com/tarquitet" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="about.github">Explora mi GitHub</span><span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+        <div class="marquee" aria-hidden="true">
+          <div class="marquee-track">MULTIMEDIA ENGINEER <b>✳</b> CREATIVE DEVELOPER <b>✳</b> VISUAL THINKER <b>✳</b> MULTIMEDIA ENGINEER <b>✳</b> CREATIVE DEVELOPER <b>✳</b> VISUAL THINKER <b>✳</b></div>
+        </div>
+      </section>
+
+      <section class="work section-wrap" id="work">
+        <div class="work-heading">
+          <div>
+            <p class="eyebrow"><span>03</span> / <span id="work-kicker">ARCHIVO VIVO</span></p>
+            <h2 class="work-title" id="work-title">Proyectos <em>en movimiento.</em></h2>
+            <p class="work-intro" data-i18n="projects.intro">Desarrollo, diseño y producción audiovisual.</p>
+          </div>
+          <div class="project-total"><span id="project-count">65</span><small>TRABAJOS</small></div>
+        </div>
+        <div class="filter-zone">
+          <span class="filter-label" id="filter-label">FILTRAR /</span>
+          <div class="filter-buttons" id="project-filters" role="group" aria-label="Filtros de proyectos"></div>
+        </div>
+        <p class="project-message" id="project-message" role="status" hidden></p>
+        <div class="project-grid" id="project-grid" aria-live="polite"></div>
+        <div class="github-status" id="github-status" aria-live="polite"></div>
+      </section>
+
+      <footer class="contact section-wrap" id="contact">
+        <div class="contact-top">
+          <div>
+            <p class="eyebrow"><span>04</span> / CONECTEMOS</p>
+            <h2>¿Tienes una idea?<br /><em>Hagámosla real.</em></h2>
+          </div>
+          <a class="contact-email" href="mailto:contact@tarquitet.com">CONTACT@TARQUITET.COM <span>↗</span></a>
+        </div>
+        <div class="social-row" id="social-links"></div>
+        <div class="footer-base">
+          <span>TARQUITET © <span id="current-year"></span></span>
+          <a href="#home">VOLVER ARRIBA ↑</a>
+          <span>BUILT WITH INTENTION</span>
+        </div>
+      </footer>
+    </main>
+
+    <script src="../common/js/cv_data.min.js"></script>
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>

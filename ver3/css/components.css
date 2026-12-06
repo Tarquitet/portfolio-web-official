@@ -1,0 +1,120 @@
+.project-browser {
+  position: relative;
+  z-index: 1;
+  padding: 18px var(--pad-side) 28px;
+}
+
+.project-browser-inner {
+  width: min(1240px, 100%);
+  margin-inline: auto;
+  padding: clamp(16px, 3vw, 28px);
+  border: 1px solid var(--glass-edge);
+  border-radius: 17px;
+  background: rgba(255, 255, 255, 0.62);
+  box-shadow: var(--glass-shadow);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.project-filters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(150px, 1fr)) auto;
+  align-items: end;
+  gap: 12px;
+}
+
+.project-filters label {
+  display: grid;
+  gap: 7px;
+  color: #766c69;
+  font-family: var(--font-tech);
+  font-size: 0.61rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.project-filters select {
+  width: 100%;
+  min-width: 0;
+  padding: 10px 34px 10px 11px;
+  border: 1px solid rgba(118, 79, 72, 0.18);
+  border-radius: 8px;
+  appearance: none;
+  background-color: rgba(255, 255, 255, 0.72);
+  background-image:
+    linear-gradient(45deg, transparent 50%, #d93025 50%),
+    linear-gradient(135deg, #d93025 50%, transparent 50%);
+  background-position: calc(100% - 15px) 50%, calc(100% - 11px) 50%;
+  background-repeat: no-repeat;
+  background-size: 4px 4px, 4px 4px;
+  color: var(--text);
+  cursor: pointer;
+  font-family: var(--font-body);
+  font-size: 0.77rem;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.project-filters select:focus-visible,
+.lang-btn:focus-visible,
+.nav-minimal a:focus-visible,
+.nav-trigger:focus-visible,
+.uni-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.project-count {
+  margin: 0 0 10px;
+  color: #827774;
+  font-family: var(--font-tech);
+  font-size: 0.66rem;
+  white-space: nowrap;
+}
+
+.uni-card.is-filtered-out {
+  display: none !important;
+}
+
+.empty-state,
+.load-error {
+  margin: 18px 0 0;
+  padding: 20px;
+  border: 1px solid var(--glass-edge);
+  border-radius: 12px;
+  background: var(--glass);
+  box-shadow: var(--glass-shadow);
+  color: var(--dim);
+  text-align: center;
+}
+
+.load-error {
+  border-color: rgba(217, 48, 37, 0.3);
+  color: #a6221c;
+}
+
+@media (max-width: 880px) {
+  .project-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .project-count {
+    grid-column: 1 / -1;
+    justify-self: end;
+  }
+}
+
+@media (max-width: 580px) {
+  .project-browser {
+    padding-inline: 15px;
+  }
+
+  .project-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .project-count {
+    grid-column: auto;
+    justify-self: start;
+  }
+}

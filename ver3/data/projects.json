@@ -1,0 +1,1285 @@
+{
+  "projects": [
+    {
+      "id": "01-gestor-local-de-portafolio",
+      "title": {
+        "es": "Gestor local de portafolio",
+        "en": "Local portfolio manager"
+      },
+      "category": "personal",
+      "type": "development",
+      "tools": [
+        "Python",
+        "Script",
+        "Software",
+        "Comunitario"
+      ],
+      "description": {
+        "es": "Script en Python que automatiza la actualización del portafolio sincronizando activos locales y entradas README; reduce el trabajo manual.",
+        "en": "Python script that automates portfolio updating by synchronizing local assets and README entries; reduces manual work."
+      },
+      "link": "https://github.com/Tarquitet/portfolio-updater",
+      "image": "https://raw.githubusercontent.com/Tarquitet/portfolio-updater/main/images/README/1769443128324.png"
+    },
+    {
+      "id": "02-orquestador-de-construccion-y-gestion",
+      "title": {
+        "es": "Orquestador de construcción y gestión",
+        "en": "Construction and management orchestrator"
+      },
+      "category": "personal",
+      "type": "development",
+      "tools": [
+        "Python",
+        "Script",
+        "Software",
+        "Comunitario"
+      ],
+      "description": {
+        "es": "Orquesta traducción, minificación y actualización del portafolio para agilizar despliegues y reducir pasos manuales.",
+        "en": "Orchestrate translation, minification and updating of the portfolio to speed up deployments and reduce manual steps."
+      },
+      "link": "https://github.com/Tarquitet/web-portfolio-manager",
+      "image": "https://raw.githubusercontent.com/Tarquitet/web-portfolio-manager/main/images/README/1769443877856.png"
+    },
+    {
+      "id": "03-convertidor-y-compresor-ogg",
+      "title": {
+        "es": "Convertidor y compresor OGG",
+        "en": "OGG converter and compressor"
+      },
+      "category": "personal",
+      "type": "development",
+      "tools": [
+        "Python",
+        "Script",
+        "Software",
+        "Comunitario"
+      ],
+      "description": {
+        "es": "Convierte y comprime audio por lotes a OGG para ahorrar ancho de banda y espacio de almacenamiento.",
+        "en": "Batch convert and compress audio to OGG to save bandwidth and storage space."
+      },
+      "link": "https://github.com/Tarquitet/ogg-convertor",
+      "image": "https://raw.githubusercontent.com/Tarquitet/ogg-convertor/main/images/README/1769445521124.png"
+    },
+    {
+      "id": "04-convertidor-html-a-pdf",
+      "title": {
+        "es": "Convertidor HTML a PDF",
+        "en": "HTML to PDF Converter"
+      },
+      "category": "personal",
+      "type": "development",
+      "tools": [
+        "Python",
+        "Script",
+        "Software",
+        "Comunitario"
+      ],
+      "description": {
+        "es": "Utilidad en Python que convierte páginas HTML a PDFs de alta calidad mediante plantillas configurables.",
+        "en": "Python utility that converts HTML pages to high-quality PDFs using configurable templates."
+      },
+      "link": "https://github.com/Tarquitet/html-2-pdf",
+      "image": "https://raw.githubusercontent.com/Tarquitet/html-2-pdf/main/images/README/1769443738317.png"
+    },
+    {
+      "id": "05-compresor-de-imagenes-offline",
+      "title": {
+        "es": "Compresor de imágenes offline",
+        "en": "Offline image compressor"
+      },
+      "category": "personal",
+      "type": "development",
+      "tools": [
+        "Python",
+        "Script",
+        "Software",
+        "Comunitario"
+      ],
+      "description": {
+        "es": "Herramienta de escritorio para optimizar imágenes por lotes, reduciendo tamaños manteniendo la calidad visual.",
+        "en": "Desktop tool to batch optimize images, reducing sizes while maintaining visual quality."
+      },
+      "link": "https://github.com/Tarquitet/image-conversor",
+      "image": "https://raw.githubusercontent.com/Tarquitet/image-conversor/main/images/README/1769206951282.avif"
+    },
+    {
+      "id": "06-conversor-de-uuids-de-minecraft",
+      "title": {
+        "es": "Conversor de UUIDs de Minecraft",
+        "en": "Minecraft UUID Converter"
+      },
+      "category": "personal",
+      "type": "development",
+      "tools": [
+        "Python",
+        "Script",
+        "Software",
+        "Comunitario"
+      ],
+      "description": {
+        "es": "Utilidad en Python para resolver y gestionar UUIDs de jugadores en distintos sistemas de autenticación.",
+        "en": "Utility in Python to resolve and manage player UUIDs in different authentication systems."
+      },
+      "link": "https://github.com/Tarquitet/minecraft_uuid_converter.git",
+      "image": "https://raw.githubusercontent.com/Tarquitet/minecraft_uuid_converter/refs/heads/main/images/README/1769448117738.png"
+    },
+    {
+      "id": "07-auto-traductor-json-i18n",
+      "title": {
+        "es": "Auto-traductor JSON (i18n)",
+        "en": "JSON auto-translator (i18n)"
+      },
+      "category": "personal",
+      "type": "development",
+      "tools": [
+        "Python",
+        "Script",
+        "Software",
+        "Comunitario"
+      ],
+      "description": {
+        "es": "Automatiza la localización de archivos JSON de texto plano con procesamiento por lotes y backends de traducción configurables.",
+        "en": "Automate the localization of plain text JSON files with batch processing and configurable translation backends."
+      },
+      "link": "https://github.com/Tarquitet/web-translator",
+      "image": "https://raw.githubusercontent.com/Tarquitet/web-translator/main/images/README/1769442012384.png"
+    },
+    {
+      "id": "08-optimizador-de-activos-minificador-css-js",
+      "title": {
+        "es": "Optimizador de activos (minificador CSS/JS)",
+        "en": "Asset optimizer (CSS/JS minifier)"
+      },
+      "category": "personal",
+      "type": "development",
+      "tools": [
+        "Python",
+        "Script",
+        "Software",
+        "Comunitario"
+      ],
+      "description": {
+        "es": "Minifica y normaliza CSS/JS para reducir el tamaño de los paquetes y corregir problemas comunes de minificación.",
+        "en": "Minify and normalize CSS/JS to reduce package sizes and fix common minification issues."
+      },
+      "link": "https://github.com/Tarquitet/minify-asset-optimizer",
+      "image": "../assets/images/design/minify-asset-optimizer.svg"
+    },
+    {
+      "id": "09-invitacion-de-boda-encargo",
+      "title": {
+        "es": "Invitación de boda (encargo)",
+        "en": "Wedding invitation (custom)"
+      },
+      "category": "personal",
+      "type": "design",
+      "tools": [
+        "Photoshop"
+      ],
+      "description": {
+        "es": "Encargo de cliente: diseño de invitación de boda con ajustes personalizados; entregables listos para impresión.",
+        "en": "Client request: wedding invitation design with personalized settings; print-ready deliverables."
+      },
+      "link": "../assets/images/design/boda_hermano_1_persona.webp",
+      "image": "../assets/images/design/boda_hermano_1_persona.webp"
+    },
+    {
+      "id": "10-miniatura-video-nostalgico-minecraft",
+      "title": {
+        "es": "Miniatura: video nostálgico Minecraft",
+        "en": "Thumbnail: Nostalgic Minecraft Video"
+      },
+      "category": "personal",
+      "type": "design",
+      "tools": [
+        "Photoshop",
+        "Miniaturas",
+        "Video",
+        "YouTube"
+      ],
+      "description": {
+        "es": "Diseño de miniatura para un vídeo sobre las fases tempranas del desarrollo de Minecraft.",
+        "en": "Thumbnail design for a video about the early stages of Minecraft development."
+      },
+      "link": "../assets/images/design/Minecraft-en-2010.webp",
+      "image": "../assets/images/design/Minecraft-en-2010.webp"
+    },
+    {
+      "id": "11-mini-edicion-invitacion-semana-santa",
+      "title": {
+        "es": "Mini edición: invitación Semana Santa",
+        "en": "Mini edition: Easter invitation"
+      },
+      "category": "personal",
+      "type": "video",
+      "tools": [
+        "DaVinci Resolve",
+        "Edici?n de Video",
+        "Video",
+        "YouTube"
+      ],
+      "description": {
+        "es": "Vídeo corto que presenta el diseño de una invitación para Semana Santa.",
+        "en": "Short video that presents the design of an invitation for Holy Week."
+      },
+      "link": "https://youtube.com/shorts/Fgi9CA35Onc?feature=share",
+      "image": "https://i.ytimg.com/vi/Fgi9CA35Onc/hqdefault.jpg"
+    },
+    {
+      "id": "12-demo-ra-modelado-3d",
+      "title": {
+        "es": "Demo RA: modelado 3D",
+        "en": "AR Demo: 3D modeling"
+      },
+      "category": "university",
+      "type": "video",
+      "tools": [
+        "Autodesk Maya",
+        "Unity",
+        "Video",
+        "YouTube"
+      ],
+      "description": {
+        "es": "Demostración de modelado 3D en Realidad Aumentada utilizando Autodesk Maya y Unity.",
+        "en": "Demonstration of 3D modeling in Augmented Reality using Autodesk Maya and Unity."
+      },
+      "link": "https://youtube.com/shorts/b6hb9cotBcM?feature=share",
+      "image": "https://i.ytimg.com/vi/b6hb9cotBcM/hqdefault.jpg"
+    },
+    {
+      "id": "13-overlay-de-cierre-para-streaming",
+      "title": {
+        "es": "Overlay de cierre para streaming",
+        "en": "Closing overlay for streaming"
+      },
+      "category": "personal",
+      "type": "design",
+      "tools": [
+        "Photoshop",
+        "Twitch",
+        "Video",
+        "YouTube"
+      ],
+      "description": {
+        "es": "Diseño de overlay para transmisiones en directo (Twitch/YouTube); entregables en PNG y PSD.",
+        "en": "Overlay design for live broadcasts (Twitch/YouTube); deliverables in PNG and PSD."
+      },
+      "link": "https://www.twitch.tv/tarquitet",
+      "image": "../assets/images/design/Fondo-offline-v1.avif"
+    },
+    {
+      "id": "14-logo-g-o-u-g",
+      "title": {
+        "es": "Logo G.O.U.G",
+        "en": "G.O.U.G Logo"
+      },
+      "category": "personal",
+      "type": "design",
+      "tools": [
+        "Photoshop"
+      ],
+      "description": {
+        "es": "Diseño de logotipo para el modpack G.O.U.G; incluye versiones vectoriales y rasterizadas.",
+        "en": "Logo design for the G.O.U.G modpack; includes vector and raster versions."
+      },
+      "link": "https://www.curseforge.com/minecraft/modpacks/goug-optimized",
+      "image": "../assets/images/design/GOUG-logo.webp"
+    },
+    {
+      "id": "15-anuncio-frontal-para-iglesia",
+      "title": {
+        "es": "Anuncio frontal para Iglesia",
+        "en": "Front advertisement for Church"
+      },
+      "category": "professional",
+      "type": "design",
+      "tools": [
+        "Photoshop"
+      ],
+      "description": {
+        "es": "Diseño de anuncio frontal para impresión y exposición en la fachada de una iglesia local.",
+        "en": "Front advertisement design for printing and display on the facade of a local church."
+      },
+      "link": "../assets/images/design/anuncio-gold-papa.avif",
+      "image": "../assets/images/design/anuncio-gold-papa.avif"
+    },
+    {
+      "id": "16-rediseno-instituto-biblico-horeb",
+      "title": {
+        "es": "Rediseño: Instituto Bíblico Horeb",
+        "en": "Redesign: Horeb Bible Institute"
+      },
+      "category": "professional",
+      "type": "design",
+      "tools": [
+        "Photoshop"
+      ],
+      "description": {
+        "es": "Rediseño de identidad visual para Instituto Bíblico Horeb, orientado a legibilidad y aplicaciones impresas.",
+        "en": "Visual identity redesign for Horeb Bible Institute, aimed at legibility and printed applications."
+      },
+      "link": "../assets/images/design/IBHOREB-1.avif",
+      "image": "../assets/images/design/IBHOREB-1.avif"
+    },
+    {
+      "id": "17-anuncio-frontal-iglesia",
+      "title": {
+        "es": "Anuncio frontal (Iglesia)",
+        "en": "Front advertisement (Church)"
+      },
+      "category": "professional",
+      "type": "design",
+      "tools": [
+        "Photoshop"
+      ],
+      "description": {
+        "es": "Diseño de anuncio frontal para impresión y exposición en la fachada de una iglesia local.",
+        "en": "Front advertisement design for printing and display on the facade of a local church."
+      },
+      "link": "../assets/images/design/IUJ-GLORIA.webp",
+      "image": "../assets/images/design/IUJ-GLORIA.webp"
+    },
+    {
+      "id": "18-miniatura-instalacion-de-modpack",
+      "title": {
+        "es": "Miniatura: instalación de modpack",
+        "en": "Thumbnail: modpack installation"
+      },
+      "category": "personal",
+      "type": "design",
+      "tools": [
+        "Photoshop",
+        "Miniaturas",
+        "Video",
+        "YouTube"
+      ],
+      "description": {
+        "es": "Miniatura diseñada para un tutorial sobre cómo instalar un modpack en Minecraft.",
+        "en": "Thumbnail designed for a tutorial on how to install a modpack in Minecraft."
+      },
+      "link": "../assets/images/design/NostalgiCraft-Modpack.webp",
+      "image": "../assets/images/design/NostalgiCraft-Modpack.webp"
+    },
+    {
+      "id": "19-maquetacion-oferta-laboral-atom-solutions",
+      "title": {
+        "es": "Maquetación: oferta laboral (ATOM Solutions)",
+        "en": "Layout: job offer (ATOM Solutions)"
+      },
+      "category": "professional",
+      "type": "design",
+      "tools": [
+        "Photoshop"
+      ],
+      "description": {
+        "es": "Maquetación del anuncio de empleo para ATOM Solutions; entregables listos para web e impresión.",
+        "en": "Layout of the job advertisement for ATOM Solutions; web and print-ready deliverables."
+      },
+      "link": "../assets/images/design/oferta_laboral_tecnico.webp",
+      "image": "../assets/images/design/oferta_laboral_tecnico.webp"
+    },
+    {
+      "id": "20-edicion-de-fotograma-cities-in-dust",
+      "title": {
+        "es": "Edición de fotograma — Cities in Dust",
+        "en": "Frame Edit — Cities in Dust"
+      },
+      "category": "university",
+      "type": "design",
+      "tools": [
+        "Photoshop",
+        "Video"
+      ],
+      "description": {
+        "es": "Edición rápida (≤1 h) de un fotograma del videoclip musical para un proyecto académico.",
+        "en": "Quick editing (≤1 h) of a frame of the music video clip for an academic project."
+      },
+      "link": "../assets/images/design/Edicion_Fotograma_CitiesInDust.avif",
+      "image": "../assets/images/design/Edicion_Fotograma_CitiesInDust.avif"
+    },
+    {
+      "id": "21-render-final-comic-universidad",
+      "title": {
+        "es": "Render final — cómic (universidad)",
+        "en": "Final render — comic (university)"
+      },
+      "category": "personal",
+      "type": "design",
+      "tools": [
+        "Autodesk Maya",
+        "Photoshop"
+      ],
+      "description": {
+        "es": "Render final de un cómic realizado de forma individual para la asignatura de Render.",
+        "en": "Final render of a comic made individually for the Rendering subject."
+      },
+      "link": "/assets/pdf/university/DavidPinto_ComicFinal_Unido_compressed.pdf",
+      "image": "../assets/images/design/preview-comic-render.webp"
+    },
+    {
+      "id": "22-propuesta-mockup-dia-multimedia",
+      "title": {
+        "es": "Propuesta mockup — Día Multimedia",
+        "en": "Mockup proposal — Multimedia Day"
+      },
+      "category": "university",
+      "type": "design",
+      "tools": [
+        "Ilustrator",
+        "Photoshop"
+      ],
+      "description": {
+        "es": "Propuesta de logo y mockup para el Día del Ingeniero Multimedia; incluye presentaciones y mockups de aplicación.",
+        "en": "Logo and mockup proposal for the Multimedia Engineer's Day; includes presentations and application mockups."
+      },
+      "link": "../assets/images/design/smartmockups_l7w4oeot.avif",
+      "image": "../assets/images/design/smartmockups_l7w4oeot.avif"
+    },
+    {
+      "id": "23-retro-cgi-art-02",
+      "title": {
+        "es": "Retro CGI Art #02",
+        "en": "Retro CGI Art #02"
+      },
+      "category": "personal",
+      "type": "design",
+      "tools": [
+        "Autodesk Maya",
+        "Photoshop"
+      ],
+      "description": {
+        "es": "Obra CGI inspirada en estética retro previa a los años 2000.",
+        "en": "CGI work inspired by retro aesthetics prior to the 2000s."
+      },
+      "link": "../assets/images/design/test_2.webp",
+      "image": "../assets/images/design/test_2.webp"
+    },
+    {
+      "id": "24-retro-cgi-art-01",
+      "title": {
+        "es": "Retro CGI Art #01",
+        "en": "Retro CGI Art #01"
+      },
+      "category": "personal",
+      "type": "design",
+      "tools": [
+        "Autodesk Maya",
+        "Photoshop"
+      ],
+      "description": {
+        "es": "Obra CGI inspirada en estética retro previa a los años 2000.",
+        "en": "CGI work inspired by retro aesthetics prior to the 2000s."
+      },
+      "link": "../assets/images/design/test_3.webp",
+      "image": "../assets/images/design/test_3.webp"
+    },
+    {
+      "id": "25-logo-fancy-land",
+      "title": {
+        "es": "Logo Fancy Land",
+        "en": "Fancy Land Logo"
+      },
+      "category": "personal",
+      "type": "design",
+      "tools": [
+        "Photoshop"
+      ],
+      "description": {
+        "es": "Diseño de logotipo para una serie de Minecraft; incluye archivos escalables.",
+        "en": "Logo design for a Minecraft series; includes scalable files."
+      },
+      "link": "../assets/images/design/Texto-Fancy-Land.avif",
+      "image": "../assets/images/design/Texto-Fancy-Land.avif"
+    },
+    {
+      "id": "26-los-suenos-hechos-realidad",
+      "title": {
+        "es": "Los sueños hechos realidad",
+        "en": "Dreams come true"
+      },
+      "category": "university",
+      "type": "design",
+      "tools": [
+        "Photoshop"
+      ],
+      "description": {
+        "es": "Diseño conceptual sobre la expresión de un mundo onírico en formato visual.",
+        "en": "Conceptual design about the expression of a dream world in visual format."
+      },
+      "link": "../assets/images/design/Transmedia - composicion narrativa - Montaje Final - David Pinto.webp",
+      "image": "../assets/images/design/Transmedia - composicion narrativa - Montaje Final - David Pinto.webp"
+    },
+    {
+      "id": "27-diseno-de-niveles-unreal-engine",
+      "title": {
+        "es": "Diseño de niveles (Unreal Engine)",
+        "en": "Level design (Unreal Engine)"
+      },
+      "category": "university",
+      "type": "development",
+      "tools": [
+        "C#",
+        "Unreal Engine"
+      ],
+      "description": {
+        "es": "Diseño de iluminación y niveles para un proyecto académico en Unreal Engine.",
+        "en": "Lighting and level design for an academic project in Unreal Engine."
+      },
+      "link": "../assets/images/dev/unreal5.avif",
+      "image": "../assets/images/dev/unreal5.avif"
+    },
+    {
+      "id": "28-rediseno-logo-verdad-fe",
+      "title": {
+        "es": "Rediseño logo — Verdad & Fe",
+        "en": "Logo redesign — Verdad & Fe"
+      },
+      "category": "professional",
+      "type": "design",
+      "tools": [
+        "Photoshop"
+      ],
+      "description": {
+        "es": "Rediseño de identidad visual para el ministerio Verdad & Fe; preparado para web e impresión.",
+        "en": "Redesign of visual identity for the Verdad & Fe ministry; prepared for web and print."
+      },
+      "link": "https://www.verdadyfe.org/",
+      "image": "../assets/images/design/V&F-6.avif"
+    },
+    {
+      "id": "29-miniatura-parkour-minecraft",
+      "title": {
+        "es": "Miniatura: Parkour Minecraft",
+        "en": "Thumbnail: Parkour Minecraft"
+      },
+      "category": "personal",
+      "type": "design",
+      "tools": [
+        "Photoshop",
+        "Miniaturas",
+        "Video",
+        "YouTube"
+      ],
+      "description": {
+        "es": "Diseño de miniatura para un vídeo de parkour en Minecraft.",
+        "en": "Thumbnail design for a parkour video in Minecraft."
+      },
+      "link": "../assets/images/design/200-Parkours---reto-1.webp",
+      "image": "../assets/images/design/200-Parkours---reto-1.webp"
+    },
+    {
+      "id": "30-sitio-web-ministerial-verdad-fe",
+      "title": {
+        "es": "Sitio web ministerial — Verdad & Fe",
+        "en": "Ministerial website — Truth & Faith"
+      },
+      "category": "professional",
+      "type": "development",
+      "tools": [
+        "HTML",
+        "CSS",
+        "Javascript",
+        "Frontend",
+        "SEO"
+      ],
+      "description": {
+        "es": "Landing page oficial desarrollada con HTML/CSS/JS para el ministerio Verdad & Fe.",
+        "en": "Official landing page developed with HTML/CSS/JS for the Verdad & Fe ministry."
+      },
+      "link": "https://www.verdadyfe.org/",
+      "image": "../assets/images/dev/verdadyfe.avif"
+    },
+    {
+      "id": "31-sitio-oficial-tarquitet",
+      "title": {
+        "es": "Sitio oficial — Tarquitet",
+        "en": "Official site — Tarquitet"
+      },
+      "category": "professional",
+      "type": "development",
+      "tools": [
+        "HTML",
+        "CSS",
+        "Javascript",
+        "Portfolio",
+        "Frontend",
+        "Web Design",
+        "Backend"
+      ],
+      "description": {
+        "es": "Sitio personal de portafolio con diseño responsive y visualización de proyectos.",
+        "en": "Personal portfolio site with responsive design and project visualization."
+      },
+      "link": "https://web.tarquitet.com/",
+      "image": "../assets/images/dev/tarquitet-site.avif"
+    },
+    {
+      "id": "32-tarquitet-version-anterior",
+      "title": {
+        "es": "Tarquitet (versión anterior)",
+        "en": "Tarquitet (previous version)"
+      },
+      "category": "professional",
+      "type": "development",
+      "tools": [
+        "HTML",
+        "CSS",
+        "Javascript",
+        "Portfolio",
+        "Frontend",
+        "Web Design",
+        "Backend"
+      ],
+      "description": {
+        "es": "Versión previa del sitio de portafolio (archivada).",
+        "en": "Previous version of the portfolio site (archived)."
+      },
+      "link": "/ver1/index.html",
+      "image": "../assets/images/dev/tarquitet-old-site.avif"
+    },
+    {
+      "id": "33-builtechraft-web-1st-ver",
+      "title": {
+        "es": "Builtechraft Web (1st ver)",
+        "en": "Builtechraft Web (1st ver)"
+      },
+      "category": "university",
+      "type": "development",
+      "tools": [
+        "HTML",
+        "CSS",
+        "Javascript",
+        "Frontend",
+        "Web Design",
+        "Minecraft",
+        "Web"
+      ],
+      "description": {
+        "es": "Sitio web para proyecto de servidor multijugador; incluye presentación del proyecto y detalles del servidor.",
+        "en": "Website for multiplayer server project; includes project presentation and server details."
+      },
+      "link": "https://tarquitet.github.io/Builtechraft-Web/",
+      "image": "../assets/images/dev/Builtechraft-web-2024.avif"
+    },
+    {
+      "id": "34-builtechraft-web",
+      "title": {
+        "es": "Builtechraft Web",
+        "en": "Builtechraft Web"
+      },
+      "category": "professional",
+      "type": "development",
+      "tools": [
+        "HTML",
+        "CSS",
+        "Javascript",
+        "Frontend",
+        "Web Design",
+        "Minecraft",
+        "Web"
+      ],
+      "description": {
+        "es": "Sitio web para proyecto de servidor multijugador; incluye presentación del proyecto y detalles del servidor.",
+        "en": "Website for multiplayer server project; includes project presentation and server details."
+      },
+      "link": "https://builtechraft.tarquitet.com/",
+      "image": "../assets/images/dev/btc-2026.avif"
+    },
+    {
+      "id": "35-instituto-biblico-horeb-web",
+      "title": {
+        "es": "Instituto Bíblico Horeb Web",
+        "en": "Horeb Web Bible Institute"
+      },
+      "category": "professional",
+      "type": "development",
+      "tools": [
+        "Academic",
+        "HTML",
+        "CSS",
+        "Javascript",
+        "Frontend",
+        "Web Design",
+        "Web"
+      ],
+      "description": {
+        "es": "Sitio web para el instituto bíblico; incluye presentación del instituto, programas académicos y contacto.",
+        "en": "Website for the Bible institute; includes presentation of the institute, academic programs and contact."
+      },
+      "link": "https://pagina-instituto.pages.dev/",
+      "image": "../assets/images/dev/instituto-web.avif"
+    },
+    {
+      "id": "36-app-gimnasio-3d-virtual",
+      "title": {
+        "es": "App Gimnasio 3D Virtual",
+        "en": "3D Virtual Gym App"
+      },
+      "category": "university",
+      "type": "development",
+      "tools": [
+        "Unity",
+        "C#",
+        "UI Mobile"
+      ],
+      "description": {
+        "es": "Aplicación móvil con demos en 360° y explicaciones biomecánicas; prototipo de UI incluido.",
+        "en": "Mobile application with 360° demos and biomechanical explanations; UI prototype included."
+      },
+      "link": "https://github.com/pintomultimedia2002/GymApp_1_2024",
+      "image": "https://raw.githubusercontent.com/pintomultimedia2002/GymApp_1_2024/refs/heads/main/Assets/prototipo-demo.png"
+    },
+    {
+      "id": "37-solver-inteligente-de-sudoku",
+      "title": {
+        "es": "Solver inteligente de Sudoku",
+        "en": "Smart Sudoku Solver"
+      },
+      "category": "university",
+      "type": "development",
+      "tools": [
+        "C#",
+        "Backtracking",
+        "IA"
+      ],
+      "description": {
+        "es": "Generador y solucionador de Sudokus mediante backtracking optimizado; prototipo de investigación.",
+        "en": "Sudoku generator and solver using optimized backtracking; research prototype."
+      },
+      "link": "https://github.com/pintomultimedia2002/Sudoku_Intelligent_Backtracking",
+      "image": "https://raw.githubusercontent.com/pintomultimedia2002/Sudoku_Intelligent_Backtracking/refs/heads/master/sudokugenerado.png"
+    },
+    {
+      "id": "38-c-i-p-s-puzzle-solver",
+      "title": {
+        "es": "C.I.P.S Puzzle Solver",
+        "en": "C.I.P.S Puzzle Solver"
+      },
+      "category": "university",
+      "type": "development",
+      "tools": [
+        "C#",
+        "Heurística",
+        "IA"
+      ],
+      "description": {
+        "es": "Mini-juego experimental de IA que resuelve puzzles numéricos mediante heurísticas.",
+        "en": "Experimental AI mini-game that solves numerical puzzles using heuristics."
+      },
+      "link": "https://github.com/pintomultimedia2002/CIPS_Intelligent_Puzzle_Solver",
+      "image": "https://raw.githubusercontent.com/pintomultimedia2002/CIPS_Intelligent_Puzzle_Solver/refs/heads/master/puzzle-solved.jpg"
+    },
+    {
+      "id": "39-agente-wumpus-world",
+      "title": {
+        "es": "Agente Wumpus World",
+        "en": "Agent Wumpus World"
+      },
+      "category": "university",
+      "type": "development",
+      "tools": [
+        "Javascript",
+        "Lógica",
+        "IA Clásica"
+      ],
+      "description": {
+        "es": "Simulación de un agente racional basada en lógica proposicional para toma de decisiones.",
+        "en": "Simulation of a rational agent based on propositional logic for decision making."
+      },
+      "link": "https://github.com/pintomultimedia2002/wumpus-world-javascript",
+      "image": "https://raw.githubusercontent.com/pintomultimedia2002/wumpus-world-javascript/refs/heads/main/src/resources/wampus.png"
+    },
+    {
+      "id": "40-algoritmo-a-pathfinding",
+      "title": {
+        "es": "Algoritmo A* (pathfinding)",
+        "en": "A* algorithm (pathfinding)"
+      },
+      "category": "university",
+      "type": "development",
+      "tools": [
+        "Javascript",
+        "Pathfinding",
+        "Algoritmos"
+      ],
+      "description": {
+        "es": "Implementación del algoritmo A* para búsqueda de caminos óptimos; incluye demo visual.",
+        "en": "Implementation of the A* algorithm to search for optimal paths; includes visual demo."
+      },
+      "link": "https://github.com/pintomultimedia2002/A_star_algorithm_Javascript",
+      "image": "https://raw.githubusercontent.com/pintomultimedia2002/A_star_algorithm_Javascript/refs/heads/main/wampus-ia.png"
+    },
+    {
+      "id": "41-asistente-carvoice",
+      "title": {
+        "es": "Asistente CarVoice",
+        "en": "CarVoice Assistant"
+      },
+      "category": "university",
+      "type": "development",
+      "tools": [
+        "HTML",
+        "CSS",
+        "Javascript",
+        "Frontend",
+        "Web Design",
+        "Voiceflow",
+        "Chatbot",
+        "Web"
+      ],
+      "description": {
+        "es": "Asistente por voz para entornos vehiculares con prototipo de interfaz web e integraciones.",
+        "en": "Voice assistant for vehicular environments with prototype web interface and integrations."
+      },
+      "link": "https://github.com/pintomultimedia2002/carvoice-assist",
+      "image": "https://raw.githubusercontent.com/pintomultimedia2002/carvoice-assist/refs/heads/main/assets/asistant-2.png"
+    },
+    {
+      "id": "42-algebrain-app",
+      "title": {
+        "es": "Algebrain App",
+        "en": "Algebrain App"
+      },
+      "category": "university",
+      "type": "development",
+      "tools": [
+        "HTML",
+        "CSS",
+        "Javascript",
+        "Frontend",
+        "Web Design",
+        "eLearning",
+        "Web App",
+        "Mobile",
+        "Web"
+      ],
+      "description": {
+        "es": "Aplicación educativa de álgebra centrada en UX; ejercicios interactivos y seguimiento de progreso.",
+        "en": "UX-focused educational algebra app; Interactive exercises and progress tracking."
+      },
+      "link": "https://github.com/pintomultimedia2002/Algebrain-App",
+      "image": "https://raw.githubusercontent.com/pintomultimedia2002/Algebrain-App/refs/heads/main/resources/images/algebrain-demo-4.png"
+    },
+    {
+      "id": "43-experiencia-vr-360",
+      "title": {
+        "es": "Experiencia VR 360°",
+        "en": "360° VR experience"
+      },
+      "category": "university",
+      "type": "development",
+      "tools": [
+        "Unity",
+        "VR",
+        "Audio 3D",
+        "C#",
+        "Immersiva",
+        "360°",
+        "Video",
+        "Audio",
+        "XR"
+      ],
+      "description": {
+        "es": "Experiencia inmersiva de terror en VR creada en Unity con audio 3D e elementos interactivos.",
+        "en": "Immersive VR horror experience created in Unity with 3D audio and interactive elements."
+      },
+      "link": "https://www.youtube.com/watch?v=Z8sgOhYMAl4",
+      "image": "../assets/images/video/audio-video-360.avif"
+    },
+    {
+      "id": "44-simulacion-3d-opengl",
+      "title": {
+        "es": "Simulación 3D OpenGL",
+        "en": "OpenGL 3D simulation"
+      },
+      "category": "university",
+      "type": "development",
+      "tools": [
+        "Unity",
+        "Simulación",
+        "3D",
+        "Físicas",
+        "WebGL",
+        "Web",
+        "C#"
+      ],
+      "description": {
+        "es": "Minijuego de recolección con físicas básicas, implementado para despliegue WebGL.",
+        "en": "Collection minigame with basic physics, implemented for WebGL deployment."
+      },
+      "link": "https://relaxed-valkyrie-75101a.netlify.app/",
+      "image": "../assets/images/dev/unity-opengl-web.avif"
+    },
+    {
+      "id": "45-sonorus-rediseno-ui",
+      "title": {
+        "es": "Sonórus — Rediseño UI",
+        "en": "Sonórus — UI Redesign"
+      },
+      "category": "university",
+      "type": "design",
+      "tools": [
+        "Figma",
+        "UI Design",
+        "Prototyping",
+        "Redesign",
+        "UI",
+        "UX",
+        "Mobile Design"
+      ],
+      "description": {
+        "es": "Rediseño de interfaz para aplicación musical; prototipos en Figma y kit de UI.",
+        "en": "Interface redesign for music application; prototypes in Figma and UI kit."
+      },
+      "link": "https://www.figma.com/design/lClUfMJDAuqfEhvXN6IN2B/Untitled?node-id=0-1&t=UD8TxB4UupRydWWD-1",
+      "image": "../assets/images/design/Sonorus-Figma.avif"
+    },
+    {
+      "id": "46-4-better-pets-app-movil",
+      "title": {
+        "es": "4 Better Pets — App móvil",
+        "en": "4 Better Pets — Mobile App"
+      },
+      "category": "university",
+      "type": "design",
+      "tools": [
+        "Figma",
+        "UX Research",
+        "Mobile Design",
+        "Prototyping",
+        "UI",
+        "UX",
+        "App Design"
+      ],
+      "description": {
+        "es": "Prototipo móvil para facilitar la adopción de mascotas; incluye investigación UX y prototipos.",
+        "en": "Mobile prototype to facilitate pet adoption; includes UX research and prototyping."
+      },
+      "link": "https://www.figma.com/design/8LDG3cejNOO7Re9Z6MMrfU/4-BETTER-PETS?node-id=0-1&t=fkQtYiNLOuIEM5Uo-1",
+      "image": "../assets/images/design/4better-pets-app.avif"
+    },
+    {
+      "id": "47-rediseno-ui-rappi",
+      "title": {
+        "es": "Rediseño UI — Rappi",
+        "en": "UI Redesign — Rappi"
+      },
+      "category": "university",
+      "type": "design",
+      "tools": [
+        "Figma",
+        "UI Kit",
+        "Redesign",
+        "UI",
+        "UX",
+        "App Design"
+      ],
+      "description": {
+        "es": "Propuesta de rediseño centrada en mejorar la experiencia de usuario y la consistencia visual.",
+        "en": "Redesign proposal focused on improving user experience and visual consistency."
+      },
+      "link": "https://www.figma.com/design/W8tY2RtS3hM7B9BQjJgpiB/David-Pinto---Redise%C3%B1o-Rappi?node-id=0-1&t=UmSvMcQEsiyU7y4s-1",
+      "image": "../assets/images/design/RedisenoRappi-Figma.avif"
+    },
+    {
+      "id": "48-in-mortal-transmedia",
+      "title": {
+        "es": "In-Mortal Transmedia",
+        "en": "In-Mortal Transmedia"
+      },
+      "category": "personal",
+      "type": "development",
+      "tools": [
+        "Storytelling",
+        "Wix",
+        "Concept Art",
+        "Narrative",
+        "Transmedia",
+        "Web Design",
+        "Web",
+        "UX"
+      ],
+      "description": {
+        "es": "Exploración narrativa transmedia sobre la evolución de las ideas; sitio del proyecto y activos narrativos.",
+        "en": "Transmedia narrative exploration of the evolution of ideas; project site and narrative assets."
+      },
+      "link": "https://pintodavid2002.wixsite.com/in-mortal",
+      "image": "../assets/images/dev/in-mortal.avif"
+    },
+    {
+      "id": "49-planty-video-instruccional",
+      "title": {
+        "es": "Planty — Video instruccional",
+        "en": "Planty — Instructional Video"
+      },
+      "category": "university",
+      "type": "video",
+      "tools": [],
+      "description": {
+        "es": "Video instruccional para Planty (cliente); incluye guía paso a paso.",
+        "en": "Instructional video for Planty (client); includes step-by-step guide."
+      },
+      "link": "https://www.youtube.com/watch?v=1AMhkDXVkqU",
+      "image": "https://i.ytimg.com/vi/1AMhkDXVkqU/hqdefault.jpg"
+    },
+    {
+      "id": "50-planty-detras-de-camaras",
+      "title": {
+        "es": "Planty — Detrás de cámaras",
+        "en": "Planty — Behind the scenes"
+      },
+      "category": "university",
+      "type": "video",
+      "tools": [],
+      "description": {
+        "es": "Material detrás de cámaras de la producción de Planty.",
+        "en": "Behind-the-scenes footage of Planty's production."
+      },
+      "link": "https://www.youtube.com/watch?v=scgv4lL-4vk",
+      "image": "https://i.ytimg.com/vi/scgv4lL-4vk/hqdefault.jpg"
+    },
+    {
+      "id": "51-iglesia-misionera-antioquia-evento",
+      "title": {
+        "es": "Iglesia Misionera Antioquia — Evento",
+        "en": "Antioquia Missionary Church — Event"
+      },
+      "category": "personal",
+      "type": "video",
+      "tools": [],
+      "description": {
+        "es": "Registro y edición de evento para Iglesia Misionera Antioquia (cliente).",
+        "en": "Registration and editing of event for Iglesia Misionera Antioquia (client)."
+      },
+      "link": "https://www.youtube.com/watch?v=zi_l5z1Yx6s",
+      "image": "https://i.ytimg.com/vi/zi_l5z1Yx6s/hqdefault.jpg"
+    },
+    {
+      "id": "52-trailer-algebrain",
+      "title": {
+        "es": "Trailer — Algebrain",
+        "en": "Trailer — Algebrain"
+      },
+      "category": "university",
+      "type": "video",
+      "tools": [],
+      "description": {
+        "es": "Tráiler promocional de la aplicación Algebrain mostrando funcionalidades y UI.",
+        "en": "Promotional trailer of the Algebrain application showing functionalities and UI."
+      },
+      "link": "https://www.youtube.com/watch?v=9rP3nJe5S4g",
+      "image": "https://i.ytimg.com/vi/9rP3nJe5S4g/hqdefault.jpg"
+    },
+    {
+      "id": "53-comercial-parodia-gymapp",
+      "title": {
+        "es": "Comercial parodia — GymApp",
+        "en": "Parody commercial — GymApp"
+      },
+      "category": "university",
+      "type": "video",
+      "tools": [],
+      "description": {
+        "es": "Comercial parodia creado como pieza promocional para GymApp.",
+        "en": "Parody commercial created as a promotional piece for GymApp."
+      },
+      "link": "https://www.youtube.com/watch?v=QWK7JctMbug",
+      "image": "https://i.ytimg.com/vi/QWK7JctMbug/hqdefault.jpg"
+    },
+    {
+      "id": "54-radionovela-suspenso",
+      "title": {
+        "es": "Radionovela — Suspenso",
+        "en": "Radio soap opera — Suspense"
+      },
+      "category": "university",
+      "type": "video",
+      "tools": [],
+      "description": {
+        "es": "Producción de radionovela en género de suspenso (archivo).",
+        "en": "Production of radio soap opera in suspense genre (archive)."
+      },
+      "link": "https://www.youtube.com/watch?v=VJC3mEY-dFU",
+      "image": "https://i.ytimg.com/vi/VJC3mEY-dFU/hqdefault.jpg"
+    },
+    {
+      "id": "55-minidocumental-arte-electronico",
+      "title": {
+        "es": "Minidocumental — Arte electrónico",
+        "en": "Minidocumentary — Electronic art"
+      },
+      "category": "university",
+      "type": "video",
+      "tools": [],
+      "description": {
+        "es": "Minidocumental sobre prácticas de arte electrónico.",
+        "en": "Minidocumentary on electronic art practices."
+      },
+      "link": "https://www.youtube.com/watch?v=P4X0pvVxqVE",
+      "image": "https://i.ytimg.com/vi/P4X0pvVxqVE/hqdefault.jpg"
+    },
+    {
+      "id": "56-brainstorming-proyecto-brock",
+      "title": {
+        "es": "Brainstorming — Proyecto Brock",
+        "en": "Brainstorming — Brock Project"
+      },
+      "category": "university",
+      "type": "video",
+      "tools": [],
+      "description": {
+        "es": "Sesión de brainstorming y material de prototipo (archivo).",
+        "en": "Brainstorming session and prototype material (file)."
+      },
+      "link": "https://www.youtube.com/watch?v=ijmfr-FB1dM",
+      "image": "https://i.ytimg.com/vi/ijmfr-FB1dM/hqdefault.jpg"
+    },
+    {
+      "id": "57-stop-motion-pixelation",
+      "title": {
+        "es": "Stop motion — Pixelation",
+        "en": "Stop motion — Pixelation"
+      },
+      "category": "university",
+      "type": "video",
+      "tools": [],
+      "description": {
+        "es": "Proyecto de animación stop-motion usando técnicas de pixelation.",
+        "en": "Stop-motion animation project using pixelation techniques."
+      },
+      "link": "https://www.youtube.com/watch?v=ui06UdetAPg",
+      "image": "https://i.ytimg.com/vi/ui06UdetAPg/hqdefault.jpg"
+    },
+    {
+      "id": "58-narrativa-visual-etica",
+      "title": {
+        "es": "Narrativa visual — Ética",
+        "en": "Visual narrative — Ethics"
+      },
+      "category": "university",
+      "type": "video",
+      "tools": [],
+      "description": {
+        "es": "Proyecto académico sobre narrativa visual y temas éticos.",
+        "en": "Academic project on visual narrative and ethical issues."
+      },
+      "link": "https://www.youtube.com/watch?v=DR1FwQc-9rQ",
+      "image": "https://i.ytimg.com/vi/DR1FwQc-9rQ/hqdefault.jpg"
+    },
+    {
+      "id": "59-render-sincronizado-3d",
+      "title": {
+        "es": "Render sincronizado 3D",
+        "en": "Synchronized 3D Render"
+      },
+      "category": "university",
+      "type": "video",
+      "tools": [],
+      "description": {
+        "es": "Render 3D sincronizado con animación (archivo).",
+        "en": "3D rendering synchronized with animation (file)."
+      },
+      "link": "https://www.youtube.com/watch?v=VcCDOt0Uujk",
+      "image": "https://i.ytimg.com/vi/VcCDOt0Uujk/hqdefault.jpg"
+    },
+    {
+      "id": "60-saco-animado-3d",
+      "title": {
+        "es": "Saco animado 3D",
+        "en": "3D animated sack"
+      },
+      "category": "university",
+      "type": "video",
+      "tools": [],
+      "description": {
+        "es": "Cortometraje/animación 3D protagonizado por un personaje tipo saco (archivo).",
+        "en": "Short film/3D animation starring a sack character (file)."
+      },
+      "link": "https://www.youtube.com/watch?v=wKekfdNC3ZY",
+      "image": "https://i.ytimg.com/vi/wKekfdNC3ZY/hqdefault.jpg"
+    },
+    {
+      "id": "61-playblast-electro-swing",
+      "title": {
+        "es": "Playblast — Electro Swing",
+        "en": "Playblast — Electro Swing"
+      },
+      "category": "university",
+      "type": "video",
+      "tools": [],
+      "description": {
+        "es": "Playblast de animación para proyecto musical (archivo).",
+        "en": "Animation playblast for musical project (file)."
+      },
+      "link": "https://youtu.be/v3VPVmA7qOs",
+      "image": "https://i.ytimg.com/vi/v3VPVmA7qOs/hqdefault.jpg"
+    },
+    {
+      "id": "62-playblast-edit-cops",
+      "title": {
+        "es": "Playblast & edit — Cops",
+        "en": "Playblast & edit — Cops"
+      },
+      "category": "university",
+      "type": "video",
+      "tools": [],
+      "description": {
+        "es": "Compilación de playblasts y edición para proyecto Cops (archivo).",
+        "en": "Compilation of playblasts and editing for Cops project (archive)."
+      },
+      "link": "https://youtu.be/V3ABRvOuce0",
+      "image": "https://i.ytimg.com/vi/V3ABRvOuce0/hqdefault.jpg"
+    },
+    {
+      "id": "63-timelapse-desarrollo-gymapp",
+      "title": {
+        "es": "Timelapse — Desarrollo GymApp",
+        "en": "Timelapse — GymApp Development"
+      },
+      "category": "university",
+      "type": "video",
+      "tools": [],
+      "description": {
+        "es": "Timelapse del proceso de desarrollo del prototipo GymApp.",
+        "en": "Timelapse of the GymApp prototype development process."
+      },
+      "link": "https://www.youtube.com/watch?v=ANcyGAwcUac",
+      "image": "https://i.ytimg.com/vi/ANcyGAwcUac/hqdefault.jpg"
+    },
+    {
+      "id": "64-dibujo-digital-mis-inicios",
+      "title": {
+        "es": "Dibujo digital — Mis inicios",
+        "en": "Digital drawing — My beginnings"
+      },
+      "category": "university",
+      "type": "video",
+      "tools": [],
+      "description": {
+        "es": "Serie de dibujos digitales tempranos que muestran la evolución personal.",
+        "en": "Series of early digital drawings showing personal evolution."
+      },
+      "link": "https://www.youtube.com/watch?v=QV04Wh2BU0E",
+      "image": "https://i.ytimg.com/vi/QV04Wh2BU0E/hqdefault.jpg"
+    },
+    {
+      "id": "65-tutorial-poo-en-java",
+      "title": {
+        "es": "Tutorial — POO en Java",
+        "en": "Tutorial — OOP in Java"
+      },
+      "category": "university",
+      "type": "video",
+      "tools": [],
+      "description": {
+        "es": "Tutorial sobre programación orientada a objetos en Java.",
+        "en": "Tutorial on object-oriented programming in Java."
+      },
+      "link": "https://www.youtube.com/watch?v=qIxRbcXezWU",
+      "image": "https://i.ytimg.com/vi/qIxRbcXezWU/hqdefault.jpg"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "language": {
+    "switch": "Cambiar idioma a inglés"
+  },
+  "nav": {
+    "home": "Inicio",
+    "projects": "Proyectos",
+    "about": "Sobre mí",
+    "contact": "Contacto",
+    "services": "SERVICIOS"
+  },
+  "sections": {
+    "profile": {
+      "title": "PERFIL",
+      "subtitle": "Sobre mí",
+      "menu": "PERFIL"
+    },
+    "development": {
+      "title": "DEVELOP<br/>CODER",
+      "subtitle": "WEB | SCRIPTS | AUTOMATIZACIÓN",
+      "menu": "DESARROLLO"
+    },
+    "video": {
+      "title": "VIDEOS<br/>EDIT",
+      "subtitle": "YOUTUBE | SHORTS",
+      "menu": "VIDEO"
+    },
+    "design": {
+      "title": "DISEÑO<br/>RENDERS",
+      "subtitle": "Miniaturas | 3D | Logos | Fondos",
+      "menu": "DISEÑO"
+    },
+    "commissions": {
+      "menu": "ARTE"
+    },
+    "contact": {
+      "title": "CONTACTO",
+      "menu": "CONTACTO"
+    }
+  },
+  "hero": {
+    "status": "DISPONIBLE PARA PROYECTOS",
+    "greeting": "Ingeniero artista.",
+    "title": "Ideas que toman forma digital.",
+    "description": "Combino ingenio tecnológico y visión artística para crear experiencias digitales claras, útiles y memorables.",
+    "cta": "Explorar proyectos",
+    "secondary": "Conoce mi enfoque",
+    "note": "Creatividad con propósito"
+  },
+  "projects": {
+    "eyebrow": "TRABAJO SELECCIONADO",
+    "title": "Proyectos",
+    "titleAccent": " destacados.",
+    "intro": "Todo mi trabajo de desarrollo, diseño y producción audiovisual.",
+    "typeLabel": "Tipo de trabajo",
+    "categoryLabel": "Categoría",
+    "toolLabel": "Herramienta",
+    "allTools": "Todas las herramientas",
+    "view": "Ver proyecto",
+    "viewDesign": "Ver diseño",
+    "viewVideo": "Ver video",
+    "count": "proyectos",
+    "empty": "No hay proyectos que coincidan con estos filtros.",
+    "error": "No se pudieron cargar los proyectos. Intenta actualizar la página."
+  },
+  "categories": {
+    "all": "Todas las categorías",
+    "professional": "Profesional",
+    "university": "Universidad",
+    "personal": "Personal"
+  },
+  "projectTypes": {
+    "all": "Todos los tipos",
+    "development": "Desarrollo",
+    "design": "Diseño",
+    "video": "Video",
+    "art": "Arte"
+  },
+  "about": {
+    "eyebrow": "PERFIL",
+    "title": "Tecnología con intención.\nDiseño con propósito.",
+    "description": "Soy David Josué Pinto Gómez, Ingeniero en Multimedia también conocido como Tarquitet. Mi trabajo vive donde la lógica de la ingeniería se encuentra con la sensibilidad artística: convierto ideas complejas en productos digitales funcionales y cuidados.",
+    "github": "Explora mi GitHub"
+  },
+  "contact": {
+    "eyebrow": "SIGUIENTE PASO",
+    "title": "¿Creamos algo",
+    "titleAccent": "extraordinario?",
+    "email": "Hablemos",
+    "socials": "TAMBIÉN ME ENCUENTRAS EN"
+  },
+  "footer": {
+    "email": "CORREO",
+    "artNetworks": "REDES ARTÍSTICAS",
+    "professionalNetworks": "REDES PROFESIONALES"
+  }
+}
