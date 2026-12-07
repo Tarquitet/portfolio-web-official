@@ -9,4 +9,4 @@ http://web.tarquitet.com/* https://web.tarquitet.com/:splat 301
 
 # Reescritura silenciosa: Todo lo que entre a la raíz carga 'ver2' internamente
 
-/ /ver3_3/index.html 200
+/ /ver3_4/index.html 200

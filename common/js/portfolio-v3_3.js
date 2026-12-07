@@ -1,10 +1,10 @@
-import { CONFIG } from "../../common/js/modules/config.js";
-import { Renderer } from "../../common/js/modules/renderer.js";
-import { UI } from "../../common/js/modules/ui.js?v=20261205-3";
+import { CONFIG } from "./modules/config.min.js";
+import { Renderer } from "./modules/renderer.min.js";
+import { UI } from "./modules/ui.min.js";
 
 const localeUrls = {
-  es: new URL("../locales/es.json?v=20261207-2", import.meta.url),
-  en: new URL("../locales/en.json?v=20261207-2", import.meta.url),
+  es: new URL("../locales/v3_3/es.json", import.meta.url),
+  en: new URL("../locales/v3_3/en.json", import.meta.url),
 };
 const githubCacheKey = "tarquitet.ver3_3.github";
 const githubCacheLifetime = 12 * 60 * 60 * 1000;
@@ -677,6 +677,44 @@ function initializeLocationEasterEgg() {
 }
 
 async function loadProjectCatalog() {
+  if (Array.isArray(window.mainPortfolio)) {
+    const categoryMap = {
+      PROFESSIONAL: "professional",
+      UNIVERSITY: "university",
+      PERSONAL: "personal",
+    };
+    const typeMap = {
+      DEV: "development",
+      DESIGN: "design",
+      VIDEO: "video",
+      ART: "art",
+    };
+    const imagePaths = window.PROJECT_CONFIG?.paths || {};
+
+    return window.mainPortfolio
+      .filter((project) => !project.pdfOnly)
+      .map((project, index) => {
+        const category = String(project.category || "").toUpperCase();
+        const fileName = project.fileName || "";
+        const image =
+          !fileName || /^(?:https?:)?\/\//i.test(fileName) || fileName.startsWith("/")
+            ? fileName
+            : `${imagePaths[category] || imagePaths.DEFAULT || "../assets/images/"}${fileName}`;
+
+        return {
+          id: project.id || `common-${index}`,
+          title: project.title || "Proyecto",
+          description: project.desc || "",
+          category: categoryMap[String(project.context || "").toUpperCase()] || "personal",
+          type: typeMap[category] || "project",
+          tools: Array.isArray(project.tools) ? project.tools : [],
+          link: project.link || "",
+          image,
+          date: project.date || "",
+        };
+      });
+  }
+
   const response = await fetch("../ver3/data/projects.json");
   if (!response.ok) throw new Error(`Project catalog returned ${response.status}`);
   const data = await response.json();

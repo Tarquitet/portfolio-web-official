@@ -13,6 +13,11 @@ Versión independiente basada en `ver3_2`; las versiones anteriores permanecen i
 - El footer concentra el correo y las redes profesionales, elimina los enlaces artísticos y reduce el espacio entre proyectos y selector de tema.
 - Se añadieron y actualizaron traducciones al español y al inglés.
 
+## Recursos compartidos
+
+- Controlador y módulos: `../common/js/portfolio-v3_3.js` y `../common/js/modules/*.min.js`.
+- Traducciones: `../common/locales/v3_3/`.
+
 ## Vista previa
 
 Abrir `index.html` mediante un servidor web local para que funcionen las traducciones, el catálogo JSON y los módulos JavaScript.
