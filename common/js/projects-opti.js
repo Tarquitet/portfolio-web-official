@@ -368,7 +368,7 @@ window.mainPortfolio = [
   {
     title: 'Builtechraft Web',
     fileName: 'btc-2026.avif',
-    link: 'https://builtechraft.tarquitet.com/',
+    link: 'https://btc.tarquitet.com/',
     desc: 'Sitio web para proyecto de servidor multijugador; incluye presentación del proyecto y detalles del servidor.',
     tools: [T.HTML, T.CSS, T.JS, T.FRONT, 'Web Design', 'Minecraft', T.WEB],
     category: CAT.DEV,
