@@ -1,0 +1,87 @@
+{
+  "language": {
+    "switch": "Switch language to Spanish"
+  },
+  "nav": {
+    "home": "Home",
+    "profile": "Profile",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hey, I'm",
+    "name": "Tarquitet",
+    "profession": "Multimedia Engineer"
+  },
+  "profile": {
+    "eyebrow": "PROFILE",
+    "title": "About me",
+    "locationHint": "DISCOVER MY LOCATION",
+    "location": "BOGOTÁ, COLOMBIA",
+    "paragraphOne": "Hi, I'm David Josué Pinto Gómez, also known online as Tarquitet. I'm a Multimedia Engineer; my work lives where engineering logic meets artistic sensibility.",
+    "paragraphTwo": "I focus on solving problems with visual clarity and a pragmatic approach, turning ideas into thoughtful, functional digital products.",
+    "paragraphThree": "I'm guided by an “Always to the next level” mindset. I look for challenges that call for innovation, strategy, and visual quality.",
+    "degree": "MULTIMEDIA ENGINEERING",
+    "focus": "DESIGN · DEVELOPMENT · VIDEO"
+  },
+  "projects": {
+    "eyebrow": "PROJECTS",
+    "title": "Explore my projects.",
+    "intro": "Filter by project type and platform; you can combine both filters.",
+    "categoryLabel": "PROJECT TYPE",
+    "platformLabel": "PLATFORM / TOOL / FORMAT",
+    "filters": {
+      "all": "ALL",
+      "personal": "PERSONAL",
+      "academic": "ACADEMIC",
+      "professional": "PROFESSIONAL",
+      "web": "WEB",
+      "code": "CODE",
+      "other": "OTHER",
+      "youtube": "YOUTUBE",
+      "thumbnails": "THUMBNAILS",
+      "figma": "FIGMA",
+      "photoshop": "PHOTOSHOP",
+      "maya": "MAYA",
+      "unity": "UNITY",
+      "unreal": "UNREAL",
+      "python": "PYTHON",
+      "csharp": "C#",
+      "davinci": "DAVINCI RESOLVE"
+    },
+    "loading": "Loading projects...",
+    "empty": "There are no projects to show yet."
+  },
+  "carousel": {
+    "nowShowing": "CURRENT SELECTION",
+    "back": "BACK TO CATEGORIES",
+    "previous": "PREVIOUS",
+    "next": "NEXT",
+    "spinning": "BROWSING",
+    "stopped": "PAUSED",
+    "viewProject": "VIEW PROJECT",
+    "university": "UNIVERSITY",
+    "professional": "PROFESSIONAL",
+    "personal": "PERSONAL",
+    "art": "ART",
+    "development": "DEVELOPMENT",
+    "design": "DESIGN",
+    "video": "VIDEO",
+    "other": "OTHER"
+  },
+  "footer": {
+    "theme": "CHOOSE A THEME",
+    "contact": "CONTACT + SOCIALS",
+    "email": "EMAIL",
+    "professionalNetworks": "PROFESSIONAL NETWORKS"
+  },
+  "status": {
+    "githubLoading": "GITHUB / CHECKING ORIGINAL REPOSITORIES...",
+    "githubLoaded": "GITHUB / {repos} REPOS / {forks} FORKS EXCLUDED / {added} ADDED",
+    "githubCached": "GITHUB / CACHED DATA / {added} PROJECTS",
+    "githubError": "GITHUB / UNAVAILABLE; CATALOG IS PRESERVED",
+    "youtubeLoading": "YOUTUBE / LOADING RECENT VIDEOS...",
+    "youtubeLoaded": "YOUTUBE / {added} NEW VIDEOS",
+    "youtubeError": "YOUTUBE / FEED UNAVAILABLE; ARCHIVE IS SHOWN"
+  }
+}
