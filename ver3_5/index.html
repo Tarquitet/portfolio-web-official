@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#050202" />
+    <meta
+      name="description"
+      content="Portafolio de David Josué Pinto Gómez, Ingeniero en Multimedia y creador digital."
+    />
+    <title>Tarquitet — Portafolio</title>
+    <link rel="icon" href="../assets/ico/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Manrope:wght@300;400;600;800&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../common/css/styles_v2.min.css" />
+    <link rel="stylesheet" href="../ver3_3/css/site.css" />
+    <link rel="stylesheet" href="css/site.css" />
+  </head>
+  <body class="v35-page">
+    <header class="v32-navbar">
+      <a class="v32-brand" href="#home" aria-label="Tarquitet — inicio">TARQUITET<span>_</span></a>
+      <div class="v35-mobile-menu">
+        <button
+          class="v35-menu-toggle"
+          type="button"
+          aria-label="Abrir menú de navegación"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+        >
+          <span class="v35-menu-icon" aria-hidden="true"><span></span></span>
+          <span class="v35-menu-label"></span>
+        </button>
+        <nav class="v32-nav-links" id="primary-navigation" aria-label="Navegación principal">
+          <a href="#home" data-i18n="nav.home">Inicio</a>
+          <a href="#profile-section" data-i18n="nav.profile">Perfil</a>
+          <a href="#projects" data-i18n="nav.projects">Proyectos</a>
+          <a href="#contact" data-i18n="nav.contact">Contacto</a>
+          <details class="v34-theme-dropdown">
+            <summary>
+              <span class="v34-theme-short" aria-hidden="true"></span>
+              <span class="v34-visually-hidden" id="theme-label" data-i18n="footer.theme">SELECCIONA UN TEMA</span>
+              <svg
+                class="v34-theme-icon"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12 3a9 9 0 1 0 0 18h1.5a1.5 1.5 0 0 0 0-3h-.5a1.5 1.5 0 0 1 0-3H16a5 5 0 0 0 0-10Z" />
+                <circle cx="7.5" cy="10.5" r=".5" />
+                <circle cx="11" cy="7.5" r=".5" />
+                <circle cx="15.5" cy="8" r=".5" />
+              </svg>
+            </summary>
+            <div class="v34-theme-panel">
+              <div class="theme-grid" role="group" aria-label="Temas">
+                <button class="theme-btn" data-theme="theme-bauhaus" type="button" title="Bauhaus"></button>
+                <button class="theme-btn" data-theme="theme-fire" type="button" title="Fire"></button>
+                <button class="theme-btn" data-theme="theme-pop" type="button" title="Pop"></button>
+                <button class="theme-btn" data-theme="theme-industrial" type="button" title="Industrial"></button>
+                <button class="theme-btn" data-theme="theme-cyber" type="button" title="Cyber"></button>
+              </div>
+            </div>
+          </details>
+        </nav>
+      </div>
+      <button id="language-toggle" class="v32-language" type="button" aria-label="Cambiar idioma">EN</button>
+    </header>
+
+    <main>
+      <section class="v32-hero" id="home" aria-labelledby="hero-title">
+        <div class="v32-hero-copy">
+          <h1 class="v32-hero-title" id="hero-title">
+            <span data-i18n="hero.greeting">Hey, soy</span>
+            <span class="v32-hero-name" data-i18n="hero.name">Tarquitet</span>
+          </h1>
+          <p class="v32-profession" data-i18n="hero.profession">Ingeniero en Multimedia</p>
+          <p class="v32-typewriter" aria-label="Especialidades">
+            <span class="v32-typewriter-mark" aria-hidden="true">&gt;</span>
+            <span class="typing-text" aria-live="polite"></span>
+            <span class="v32-typewriter-caret" aria-hidden="true">_</span>
+          </p>
+        </div>
+        <a class="v32-scroll-cue" href="#profile-section" aria-label="Ir al perfil"><span></span></a>
+      </section>
+
+      <section class="profile-section v32-profile" id="profile-section">
+        <div class="v32-section-heading">
+          <span class="v32-index">01 / <span data-i18n="profile.eyebrow">PERFIL</span></span>
+          <h2 class="p-title" data-i18n="profile.title">Mi perfil</h2>
+        </div>
+        <div class="profile-grid">
+          <figure class="p-visual v32-portrait">
+            <img
+              class="p-img-front"
+              src="../assets/images/profile/profile.webp"
+              alt="David Josué Pinto Gómez"
+              loading="lazy"
+              decoding="async"
+            />
+            <button
+              class="colombia-tag v33-location-easter-egg"
+              id="location-easter-egg"
+              type="button"
+              aria-expanded="false"
+            >
+              <span data-i18n="profile.locationHint">DESCUBRE MI UBICACIÓN</span>
+              <span class="v33-location-name" data-i18n="profile.location" hidden>BOGOTÁ, COLOMBIA</span>
+            </button>
+          </figure>
+          <div class="p-content v32-profile-copy">
+            <div class="p-bio">
+              <p data-i18n="profile.paragraphOne">
+                ¡Hola, soy David Josué Pinto Gómez! También conocido como Tarquitet en internet. Soy Ingeniero en
+                Multimedia; mi trabajo nace donde la lógica de la ingeniería se encuentra con la sensibilidad artística.
+              </p>
+              <p data-i18n="profile.paragraphTwo">
+                Me enfoco en solucionar problemas con claridad visual y un enfoque pragmático: convierto ideas en
+                productos digitales funcionales y cuidados.
+              </p>
+              <p data-i18n="profile.paragraphThree">
+                Me define la mentalidad “Always to the next level”. Busco retos que exijan innovación, estrategia y
+                calidad visual.
+              </p>
+            </div>
+            <div class="v32-profile-facts">
+              <span data-i18n="profile.degree">INGENIERÍA EN MULTIMEDIA</span>
+              <span data-i18n="profile.focus">DISEÑO · DESARROLLO · VIDEO</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="v32-projects" id="projects">
+        <div class="v32-section-heading v32-project-heading">
+          <div>
+            <span class="v32-index">02 / <span data-i18n="projects.eyebrow">PROYECTOS</span></span>
+            <h2 data-i18n="projects.title">Elige una herramienta.</h2>
+            <p data-i18n="projects.intro">Cada selección abre un recorrido por proyectos distintos.</p>
+          </div>
+          <span class="v32-project-mark" aria-hidden="true">T.</span>
+        </div>
+
+        <div class="v33-filter-groups" id="program-list">
+          <section class="v33-filter-group" aria-labelledby="category-filter-label">
+            <h3 class="v33-filter-heading" id="category-filter-label" data-i18n="projects.categoryLabel">
+              TIPO DE PROYECTO
+            </h3>
+            <div class="v33-filter-options" id="category-filter-list" role="group" aria-labelledby="category-filter-label"></div>
+          </section>
+          <section class="v33-filter-group" aria-labelledby="platform-filter-label">
+            <h3 class="v33-filter-heading" id="platform-filter-label" data-i18n="projects.platformLabel">
+              PLATAFORMA / HERRAMIENTA / FORMATO
+            </h3>
+            <div
+              class="v33-filter-options v33-platform-options"
+              id="platform-filter-list"
+              role="group"
+              aria-labelledby="platform-filter-label"
+            ></div>
+          </section>
+        </div>
+        <div class="v32-source-status" aria-live="polite">
+          <span id="github-status"></span>
+          <span id="youtube-status"></span>
+        </div>
+
+        <section class="v32-carousel" id="carousel-panel" aria-label="Proyectos seleccionados" hidden>
+          <div class="v32-carousel-heading">
+            <div>
+              <span class="v32-index" data-i18n="carousel.nowShowing">RECORRIDO ACTIVO</span>
+              <h3 id="carousel-title"></h3>
+            </div>
+            <button class="v32-back-button" id="carousel-close" type="button">
+              <span aria-hidden="true">←</span> <span data-i18n="carousel.back">VOLVER A CATEGORÍAS</span>
+            </button>
+          </div>
+          <div class="v32-carousel-window" id="carousel-window" tabindex="0" aria-label="Carrusel de proyectos">
+            <div class="v32-carousel-track" id="carousel-track" aria-live="off"></div>
+          </div>
+          <div class="v32-carousel-controls">
+            <button class="v32-arrow-button" id="carousel-previous" type="button">
+              <span aria-hidden="true">←</span> <span data-i18n="carousel.previous">ANTERIOR</span>
+            </button>
+            <div class="v32-carousel-position">
+              <span id="carousel-position">01</span><span class="v32-position-divider">/</span
+              ><span id="carousel-total">00</span>
+              <span class="v32-reel-status" id="reel-status" aria-live="polite"></span>
+            </div>
+            <button class="v32-arrow-button" id="carousel-next" type="button">
+              <span data-i18n="carousel.next">SIGUIENTE</span> <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <footer id="contact" class="v32-footer">
+      <div class="footer-container">
+        <span class="footer-section-label" id="footer-contact-label"></span>
+        <div class="contact-grid" id="contact-inject"></div>
+        <div class="footer-bottom">TARQUITET © <span id="footer-year"></span></div>
+      </div>
+      <div id="toast" aria-live="polite"></div>
+    </footer>
+
+    <script src="../common/js/utils.min.js"></script>
+    <script src="../common/js/projects-opti.min.js"></script>
+    <script src="../common/js/cv_data.min.js"></script>
+    <script type="module" src="../common/js/portfolio-v3_3.js"></script>
+    <script src="js/responsive.js"></script>
+  </body>
+</html>
